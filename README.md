@@ -5,7 +5,7 @@
 **Propuesta de diseño gráfico interactivo para visibilizar y gestionar gatos callejeros en Recoleta, Santiago.**  
 Estimación: ~6.232 gatos sin control sanitario (1 por 7 mascotas).[cite:3]
 
-![Hero Screenshot](hero-preview.png) <!-- Reemplaza con captura de tu hero -->
+ <!-- Reemplaza con captura de tu hero -->
 
 ## 🎯 Descripción del Proyecto
 Plataforma web que conecta vecinos, información y acción:  
